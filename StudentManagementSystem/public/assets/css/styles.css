@@ -1,0 +1,5 @@
+/* Basic styles and spacing overrides */
+body { padding-top: 60px; }
+.container { max-width: 1000px; }
+.table { font-size: 0.95rem; }
+
